@@ -1,0 +1,62 @@
+.contact-container {
+    margin-top: 30px;
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+
+        input {
+            width: 400px;
+            height: 50px;
+            border: 2px solid #d6d6d6;
+            border-radius: 10px;
+        }
+
+        button {
+            width: 200px;
+            height: 50px;
+            background-color: #1d3557;
+            color: #ffffff;
+            border: 2px solid #1d3557;
+            border-radius: 20px;
+            cursor: pointer;
+
+            &:hover {
+                background-color: #457b9d;
+            }
+        }
+    }
+}
+
+input::placeholder {
+    text-align: center;
+    text-transform: capitalize;
+    color: #777777;
+}
+
+.card {
+    border: 2px solid #d6d6d6;
+    border-radius: 20px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    background-color: #ffffff;
+
+    h2 {
+        text-transform: capitalize;
+        color: #1d3557;
+    }
+
+    p {
+        text-transform: capitalize;
+        color: #555555;
+    }
+}

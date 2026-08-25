@@ -1,0 +1,21 @@
+.navbar-container {
+    display: flex;
+    justify-content: space-evenly;
+    border: 2px solid #1d3557;
+    padding: 20px 20px;
+    border-radius: 20px;
+    background-color: #1d3557;
+
+    a {
+        text-transform: capitalize;
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 20px;
+        transition: 0.3s ease;
+
+        &:hover {
+            color: #a8dadc;
+            transform: scale(1.1);
+        }
+    }
+}

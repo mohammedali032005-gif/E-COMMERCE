@@ -1,0 +1,36 @@
+.page-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    .cards{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        width: 350px;
+        border: 2px solid black;
+        border-radius: 20px;
+        flex-direction: column;
+        margin-top: 30px;
+        padding: 20px 20px;
+        gap: 30px;
+        h1{
+            text-transform: capitalize;
+        }
+        h2{
+            text-transform: capitalize;
+        }
+        img{
+            height: 200px;
+            width: 350px;
+        }
+        p{
+            text-transform: capitalize;
+            text-align: justify;
+        }
+        span{
+            text-decoration: underline;
+            color: red;
+        }
+    }
+}
